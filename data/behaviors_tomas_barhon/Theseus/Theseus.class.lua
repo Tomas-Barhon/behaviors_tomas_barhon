@@ -18,7 +18,7 @@ return {
                         soldier:IsAlive() and
                         soldier:GetType() == EntityType.Person and
                         (
-                            bb.name == "Theseus"
+                            string.match(soldier:GetClassName(), "af_pol")
                         )
                     then
                         return true

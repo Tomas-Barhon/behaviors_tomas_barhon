@@ -2,7 +2,8 @@
   "name": "behaviors_tomas_barhon",
   "trees": [
     "Theseus\\Advance.bt",
-    "Theseus\\Listen.bt"
+    "Theseus\\Listen.bt",
+    "Theseus\\SafePath.bt"
   ],
   "initScripts": [
     "Theseus\\Theseus.class.lua",
